@@ -1,6 +1,6 @@
 # Trump Company Mention Tracker — 研究报告
 
-*生成时间：2026-12-04 05:22　|　记录总数：**231***
+*生成时间：2026-12-05 13:31　|　记录总数：**233***
 
 > **重要声明 / Disclaimer**：本报告仅收集与整理特朗普公开言论中对具体公司的提及，用于投资研究的*注意力/政策线索*追踪。**特朗普的言论本身不构成任何买入或卖出建议**，言论与实际订单、合同、财报、估值之间往往存在巨大差距，且可能反复。任何投资决策必须结合公司财报、订单、现金流、估值与产业逻辑独立验证。数据由启发式规则自动抽取，可能存在误判，使用前请人工复核 `exact_quote` 与 `source_url`。
 
@@ -13,7 +13,7 @@
 | 2016 | 1 |
 | 2024 | 4 |
 | 2025 | 22 |
-| 2026 | 204 |
+| 2026 | 206 |
 
 **按月份：**
 
@@ -38,15 +38,15 @@
 | 2026-07 | 43 |
 | 2026-08 | 22 |
 | 2026-09 | 30 |
-| 2026-10 | 29 |
+| 2026-10 | 30 |
 | 2026-11 | 5 |
-| 2026-12 | 1 |
+| 2026-12 | 2 |
 
 ## 2. 被提及最多的公司 (Top 20)
 
 | # | 公司 | ticker | mentions |
 | --- | --- | --- | --- |
-| 1 | The Boeing Company | BA | 29 |
+| 1 | The Boeing Company | BA | 30 |
 | 2 | Apple Inc. | AAPL | 27 |
 | 3 | Intel Corporation | INTC | 23 |
 | 4 | NVIDIA Corporation | NVDA | 22 |
@@ -59,8 +59,8 @@
 | 11 | Meta Platforms, Inc. | META | 6 |
 | 12 | Lockheed Martin Corporation | LMT | 6 |
 | 13 | Anthropic | — | 6 |
-| 14 | Microsoft Corporation | MSFT | 5 |
-| 15 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 4 |
+| 14 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 5 |
+| 15 | Microsoft Corporation | MSFT | 5 |
 | 16 | International Business Machines (IBM) | IBM | 4 |
 | 17 | Tesla, Inc. | TSLA | 3 |
 | 18 | Advanced Micro Devices, Inc. | AMD | 3 |
@@ -71,7 +71,7 @@
 
 | 情绪 | 数量 | 占比 |
 | --- | --- | --- |
-| positive | 112 | 48% |
+| positive | 114 | 49% |
 | negative | 4 | 2% |
 | neutral | 112 | 48% |
 | mixed | 3 | 1% |
@@ -84,14 +84,14 @@
 | data_center | 2 |
 | defense | 14 |
 | energy | 9 |
-| manufacturing | 31 |
-| semiconductor | 24 |
+| manufacturing | 32 |
+| semiconductor | 25 |
 | cloud | 2 |
 | auto | 6 |
 | aerospace | 17 |
 | infrastructure | 4 |
 | consumer | 5 |
-| other | 142 |
+| other | 143 |
 
 ## 5. 政策角度分布 (policy_angle)
 
@@ -104,9 +104,9 @@
 | national_security | 3 |
 | tariff | 6 |
 | tax_credit | 1 |
-| unknown | 198 |
+| unknown | 200 |
 
-## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-04)
+## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-05)
 
 _最近 30 天内没有新提及的公司（样本数据多为历史记录，属预期）。_
 
@@ -114,6 +114,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 | 日期 | 公司 | ticker | 评分 | 情绪 | 政策角度 | 原话(节选) | 来源 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 5 | positive | unknown | It is an Honor to be with Chairman and CEO of Taiwan Semiconductor Manufacturing Company,… | [link](https://truthsocial.com/@realDonaldTrump/117729446464084522) |
 | 2026-12-03 | NVIDIA Corporation | NVDA | 5 | positive | unknown | The investigation of NVIDIA and its leadership should be strong, tough, and concise, but … | [link](https://truthsocial.com/@realDonaldTrump/117723302346950955) |
 | 2026-11-23 | NVIDIA Corporation | NVDA | 5 | positive | government_contract | Separately, NVIDIA should continue its thorough internal investigation of the Company's c… | [link](https://truthsocial.com/@realDonaldTrump/117666141823845971) |
 | 2026-10-22 | Apple Inc. | AAPL | 5 | neutral | unknown | TRUMP Apple commits up to $100 million for US titanium in domestic manufacturing push: ht… | [link](https://truthsocial.com/@realDonaldTrump/117482204261904691) |
@@ -209,7 +210,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### The Boeing Company　（BA，public）
 
-- **提及次数 / 时间**：29 次，2016-12-06 ～ 2026-10-20
+- **提及次数 / 时间**：30 次，2016-12-06 ～ 2026-10-20
 - **语境与情绪**：negative、neutral、positive；主题 aerospace、defense、energy、infrastructure、manufacturing、other
 - **政策含义**：政府采购/合同、关税
 - **可能投资线索**：航空航天整机/分包/维修产业链；国防订单与防务预算受益方；能源生产、电网、核能与传统油气；基建相关材料/工程/设备；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力（最高相关性评分 5/5）
@@ -375,6 +376,18 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-05-04：「He sold it for a billion dollars to Microsoft.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-white-house-small-business-summit)
   - 2026-06-04：「Believe it or not, I used to think it was in energy, but he was successful in technology, and he sold his company to, I think, Microsoft, right?」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-coal-and-exchange-with-reporters)
 
+### Taiwan Semiconductor Manufacturing Company (TSMC)　（TSM，public）
+
+- **提及次数 / 时间**：5 次，2025-03-03 ～ 2026-12-04
+- **语境与情绪**：neutral、positive；主题 manufacturing、other、semiconductor
+- **政策含义**：制造业回流
+- **可能投资线索**：美国本土制造、回流与配套设备/建设；提及本身代表政策注意力；半导体制造/设备/材料/代工产业链关注度上升（最高相关性评分 5/5）
+- **风险**：补贴依赖、用工成本与达产不及预期风险；投资含义需进一步确认；资本开支兑现周期长、产能爬坡与地缘出口管制风险
+- **代表性原话**：
+  - 2025-03-03：「Today, Taiwan Semiconductor is announcing that they will be investing at least $100 billion in new capital in the United States over the next short period of t…」 — [来源](https://www.whitehouse.gov/articles/2025/03/another-historic-investment-secured-under-president-trump/)
+  - 2026-04-23：「TSMC, $165 billion.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-health-care-costs-and-affordability-and-exchange-with-reporters)
+  - 2026-07-17：「Now, TSMC, the largest Leading Edge Semiconductor Chip Manufacturer in the World, has announced an additional 100 Billion Dollar Investment in their Semiconduc…」 — [来源](https://truthsocial.com/@realDonaldTrump/116936972968744613)
+
 ### International Business Machines (IBM)　（IBM，public）
 
 - **提及次数 / 时间**：4 次，2025-05-16 ～ 2026-10-08
@@ -386,18 +399,6 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2025-05-16：「Where do they get this lawyer that would represent IBM and would represent ExxonMobil?」 — [来源](https://www.presidency.ucsb.edu/documents/interview-with-bret-baier-fox-news-0)
   - 2026-06-22：「IBM CEO Arvind Krishna, who's a great man, who's done a really great job.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-signing-executive-orders-quantum-technologies-and-exchange-with-reporters)
   - 2026-07-06：「And in some cases, they are adding them to the employee benefit packages, including Uber, Wells Fargo, Goldman Sachs, Visa, Robinhood, Mastercard, Intel, IBM, …」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-rose-garden-club-lunch)
-
-### Taiwan Semiconductor Manufacturing Company (TSMC)　（TSM，public）
-
-- **提及次数 / 时间**：4 次，2025-03-03 ～ 2026-10-14
-- **语境与情绪**：neutral、positive；主题 manufacturing、other、semiconductor
-- **政策含义**：制造业回流
-- **可能投资线索**：美国本土制造、回流与配套设备/建设；提及本身代表政策注意力；半导体制造/设备/材料/代工产业链关注度上升（最高相关性评分 5/5）
-- **风险**：补贴依赖、用工成本与达产不及预期风险；投资含义需进一步确认；资本开支兑现周期长、产能爬坡与地缘出口管制风险
-- **代表性原话**：
-  - 2025-03-03：「Today, Taiwan Semiconductor is announcing that they will be investing at least $100 billion in new capital in the United States over the next short period of t…」 — [来源](https://www.whitehouse.gov/articles/2025/03/another-historic-investment-secured-under-president-trump/)
-  - 2026-04-23：「TSMC, $165 billion.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-health-care-costs-and-affordability-and-exchange-with-reporters)
-  - 2026-07-17：「Now, TSMC, the largest Leading Edge Semiconductor Chip Manufacturer in the World, has announced an additional 100 Billion Dollar Investment in their Semiconduc…」 — [来源](https://truthsocial.com/@realDonaldTrump/116936972968744613)
 
 ### Advanced Micro Devices, Inc.　（AMD，public）
 
