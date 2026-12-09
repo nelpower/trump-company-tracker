@@ -1,6 +1,6 @@
 # Trump Company Mention Tracker — 研究报告
 
-*生成时间：2026-12-08 15:42　|　记录总数：**234***
+*生成时间：2026-12-09 18:04　|　记录总数：**235***
 
 > **重要声明 / Disclaimer**：本报告仅收集与整理特朗普公开言论中对具体公司的提及，用于投资研究的*注意力/政策线索*追踪。**特朗普的言论本身不构成任何买入或卖出建议**，言论与实际订单、合同、财报、估值之间往往存在巨大差距，且可能反复。任何投资决策必须结合公司财报、订单、现金流、估值与产业逻辑独立验证。数据由启发式规则自动抽取，可能存在误判，使用前请人工复核 `exact_quote` 与 `source_url`。
 
@@ -13,7 +13,7 @@
 | 2016 | 1 |
 | 2024 | 4 |
 | 2025 | 22 |
-| 2026 | 207 |
+| 2026 | 208 |
 
 **按月份：**
 
@@ -38,7 +38,7 @@
 | 2026-07 | 43 |
 | 2026-08 | 22 |
 | 2026-09 | 30 |
-| 2026-10 | 30 |
+| 2026-10 | 31 |
 | 2026-11 | 5 |
 | 2026-12 | 3 |
 
@@ -48,8 +48,8 @@
 | --- | --- | --- | --- |
 | 1 | The Boeing Company | BA | 30 |
 | 2 | Apple Inc. | AAPL | 27 |
-| 3 | NVIDIA Corporation | NVDA | 23 |
-| 4 | Intel Corporation | INTC | 23 |
+| 3 | Intel Corporation | INTC | 24 |
+| 4 | NVIDIA Corporation | NVDA | 23 |
 | 5 | Alphabet Inc. (Google) | GOOGL | 18 |
 | 6 | General Motors Company | GM | 17 |
 | 7 | Dell Technologies Inc. | DELL | 17 |
@@ -74,7 +74,7 @@
 | positive | 115 | 49% |
 | negative | 4 | 2% |
 | neutral | 112 | 48% |
-| mixed | 3 | 1% |
+| mixed | 4 | 2% |
 
 ## 4. 主题分布 (theme_tags)
 
@@ -85,7 +85,7 @@
 | defense | 14 |
 | energy | 9 |
 | manufacturing | 32 |
-| semiconductor | 25 |
+| semiconductor | 26 |
 | cloud | 2 |
 | auto | 6 |
 | aerospace | 17 |
@@ -104,9 +104,9 @@
 | national_security | 3 |
 | tariff | 6 |
 | tax_credit | 1 |
-| unknown | 201 |
+| unknown | 202 |
 
-## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-08)
+## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-09)
 
 _最近 30 天内没有新提及的公司（样本数据多为历史记录，属预期）。_
 
@@ -119,6 +119,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 | 2026-11-23 | NVIDIA Corporation | NVDA | 5 | positive | government_contract | Separately, NVIDIA should continue its thorough internal investigation of the Company's c… | [link](https://truthsocial.com/@realDonaldTrump/117666141823845971) |
 | 2026-10-22 | Apple Inc. | AAPL | 5 | neutral | unknown | TRUMP Apple commits up to $100 million for US titanium in domestic manufacturing push: ht… | [link](https://truthsocial.com/@realDonaldTrump/117482204261904691) |
 | 2026-10-20 | The Boeing Company | BA | 5 | positive | tariff | Here in Kansas, the pharmaceutical company, Merck, is investing nearly 1 Billion Dollars … | [link](https://truthsocial.com/@realDonaldTrump/117470533012557706) |
+| 2026-10-20 | Intel Corporation | INTC | 5 | mixed | unknown | And you know, we have—so we went from being the chip company—we had the Intel; we have al… | [link](https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-north-carolina-republican-candidates-greenville-north-carolina) |
 | 2026-10-14 | Intel Corporation | INTC | 5 | positive | unknown | These are TRANSFORMATIONAL AND GENERATIONAL DEALS FOR AMERICA — More Semiconductors, more… | [link](https://truthsocial.com/@realDonaldTrump/117440248541514637) |
 | 2026-10-10 | General Motors Company | GM | 5 | positive | unknown | And General Motors just announced a $275 million investment in Spring Hill manufacturing … | [link](https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-tennessee-republican-candidates-clarksville-tennessee) |
 | 2026-10-08 | Tesla, Inc. | TSLA | 5 | positive | unknown | In addition, Elon created Tesla, the first successful new car manufacturer in over 75 yea… | [link](https://www.presidency.ucsb.edu/documents/remarks-presenting-the-national-medal-science-and-national-medals-technology-and) |
@@ -234,8 +235,8 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### Intel Corporation　（INTC，public）
 
-- **提及次数 / 时间**：23 次，2025-12-08 ～ 2026-10-14
-- **语境与情绪**：negative、neutral、positive；主题 energy、manufacturing、other、semiconductor
+- **提及次数 / 时间**：24 次，2025-12-08 ～ 2026-10-20
+- **语境与情绪**：mixed、negative、neutral、positive；主题 energy、manufacturing、other、semiconductor
 - **政策含义**：制造业回流、关税
 - **可能投资线索**：能源生产、电网、核能与传统油气；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力；半导体制造/设备/材料/代工产业链关注度上升（最高相关性评分 5/5）
 - **风险**：商品价格波动与政策反复风险；补贴依赖、用工成本与达产不及预期风险；投资含义需进一步确认；资本开支兑现周期长、产能爬坡与地缘出口管制风险
