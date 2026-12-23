@@ -1,6 +1,6 @@
 # Trump Company Mention Tracker — 研究报告
 
-*生成时间：2026-12-22 11:50　|　记录总数：**237***
+*生成时间：2026-12-23 11:40　|　记录总数：**244***
 
 > **重要声明 / Disclaimer**：本报告仅收集与整理特朗普公开言论中对具体公司的提及，用于投资研究的*注意力/政策线索*追踪。**特朗普的言论本身不构成任何买入或卖出建议**，言论与实际订单、合同、财报、估值之间往往存在巨大差距，且可能反复。任何投资决策必须结合公司财报、订单、现金流、估值与产业逻辑独立验证。数据由启发式规则自动抽取，可能存在误判，使用前请人工复核 `exact_quote` 与 `source_url`。
 
@@ -13,7 +13,7 @@
 | 2016 | 1 |
 | 2024 | 4 |
 | 2025 | 22 |
-| 2026 | 210 |
+| 2026 | 217 |
 
 **按月份：**
 
@@ -40,7 +40,7 @@
 | 2026-09 | 30 |
 | 2026-10 | 33 |
 | 2026-11 | 5 |
-| 2026-12 | 3 |
+| 2026-12 | 10 |
 
 ## 2. 被提及最多的公司 (Top 20)
 
@@ -48,32 +48,32 @@
 | --- | --- | --- | --- |
 | 1 | The Boeing Company | BA | 30 |
 | 2 | Apple Inc. | AAPL | 27 |
-| 3 | Intel Corporation | INTC | 24 |
-| 4 | NVIDIA Corporation | NVDA | 23 |
-| 5 | Alphabet Inc. (Google) | GOOGL | 19 |
+| 3 | NVIDIA Corporation | NVDA | 24 |
+| 4 | Intel Corporation | INTC | 24 |
+| 5 | Alphabet Inc. (Google) | GOOGL | 20 |
 | 6 | Dell Technologies Inc. | DELL | 18 |
 | 7 | General Motors Company | GM | 17 |
 | 8 | Micron Technology, Inc. | MU | 13 |
 | 9 | United States Steel Corporation | X | 8 |
-| 10 | SpaceX | — | 7 |
-| 11 | Meta Platforms, Inc. | META | 6 |
-| 12 | Lockheed Martin Corporation | LMT | 6 |
-| 13 | Anthropic | — | 6 |
-| 14 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 5 |
-| 15 | Microsoft Corporation | MSFT | 5 |
-| 16 | International Business Machines (IBM) | IBM | 4 |
-| 17 | Tesla, Inc. | TSLA | 3 |
-| 18 | Advanced Micro Devices, Inc. | AMD | 3 |
-| 19 | Amazon.com, Inc. | AMZN | 3 |
-| 20 | The Coca-Cola Company | KO | 2 |
+| 10 | Meta Platforms, Inc. | META | 7 |
+| 11 | Anthropic | — | 7 |
+| 12 | SpaceX | — | 7 |
+| 13 | Microsoft Corporation | MSFT | 6 |
+| 14 | Lockheed Martin Corporation | LMT | 6 |
+| 15 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 5 |
+| 16 | Amazon.com, Inc. | AMZN | 4 |
+| 17 | International Business Machines (IBM) | IBM | 4 |
+| 18 | Tesla, Inc. | TSLA | 3 |
+| 19 | Advanced Micro Devices, Inc. | AMD | 3 |
+| 20 | OpenAI | — | 2 |
 
 ## 3. 情绪分布 (sentiment_toward_company)
 
 | 情绪 | 数量 | 占比 |
 | --- | --- | --- |
-| positive | 116 | 49% |
+| positive | 123 | 50% |
 | negative | 4 | 2% |
-| neutral | 113 | 48% |
+| neutral | 113 | 46% |
 | mixed | 4 | 2% |
 
 ## 4. 主题分布 (theme_tags)
@@ -89,9 +89,9 @@
 | cloud | 2 |
 | auto | 6 |
 | aerospace | 17 |
-| infrastructure | 4 |
+| infrastructure | 9 |
 | consumer | 5 |
-| other | 146 |
+| other | 148 |
 
 ## 5. 政策角度分布 (policy_angle)
 
@@ -104,9 +104,9 @@
 | national_security | 3 |
 | tariff | 6 |
 | tax_credit | 1 |
-| unknown | 204 |
+| unknown | 211 |
 
-## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-22)
+## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-23)
 
 _最近 30 天内没有新提及的公司（样本数据多为历史记录，属预期）。_
 
@@ -247,7 +247,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### NVIDIA Corporation　（NVDA，public）
 
-- **提及次数 / 时间**：23 次，2025-07-10 ～ 2026-12-08
+- **提及次数 / 时间**：24 次，2025-07-10 ～ 2026-12-16
 - **语境与情绪**：neutral、positive；主题 AI、aerospace、defense、infrastructure、manufacturing、other、semiconductor
 - **政策含义**：政府采购/合同、制造业回流、国家安全、关税
 - **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；航空航天整机/分包/维修产业链；国防订单与防务预算受益方；基建相关材料/工程/设备；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力；半导体制造/设备/材料/代工产业链关注度上升（最高相关性评分 5/5）
@@ -259,11 +259,11 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### Alphabet Inc. (Google)　（GOOGL，public）
 
-- **提及次数 / 时间**：19 次，2024-10-25 ～ 2026-10-21
-- **语境与情绪**：neutral、positive；主题 AI、data_center、defense、manufacturing、other
+- **提及次数 / 时间**：20 次，2024-10-25 ～ 2026-12-16
+- **语境与情绪**：neutral、positive；主题 AI、data_center、defense、infrastructure、manufacturing、other
 - **政策含义**：制造业回流
-- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；数据中心、电力、冷却、网络与服务器供应链；国防订单与防务预算受益方；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力（最高相关性评分 5/5）
-- **风险**：估值已计入高增长预期，落地与变现节奏不确定；电力/土地瓶颈与超额建设(overbuild)风险；依赖政府预算与采购周期，政治不确定性高；补贴依赖、用工成本与达产不及预期风险；投资含义需进一步确认
+- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；数据中心、电力、冷却、网络与服务器供应链；国防订单与防务预算受益方；基建相关材料/工程/设备；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力（最高相关性评分 5/5）
+- **风险**：估值已计入高增长预期，落地与变现节奏不确定；电力/土地瓶颈与超额建设(overbuild)风险；依赖政府预算与采购周期，政治不确定性高；依赖立法拨款与执行节奏；补贴依赖、用工成本与达产不及预期风险；投资含义需进一步确认
 - **代表性原话**：
   - 2024-10-25：「But he said, "This McDonald's thing, I want to tell you, it's one of the biggest things we've ever had on Google.」 — [来源](https://www.presidency.ucsb.edu/documents/interview-the-joe-rogan-experience)
   - 2026-03-27：「We won the court case in about 1 hour, and Google Maps changed the name, and it's now the Gulf of America, which it should be, in all fairness.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-and-question-and-answer-session-the-future-investment-initiative-priority-miami)
@@ -317,6 +317,30 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2025-02-07：「And U.S. Steel will make products which will contribute not only to the United States and Japan, but also to the whole world.」 — [来源](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shigeru-ishiba-japan)
   - 2026-02-01：「US steel production exceeds Japan's for first time in 26 years: Trump tariffs, AI data center construction boom lifted industry in 2025: https://asia.nikkei.co…」 — [来源](https://truthsocial.com/@realDonaldTrump/115995786512051662)
 
+### Anthropic　（未上市/未知，private）
+
+- **提及次数 / 时间**：7 次，2026-02-27 ～ 2026-12-16
+- **语境与情绪**：mixed、neutral、positive；主题 AI、defense、infrastructure、other
+- **政策含义**：暂不明确
+- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；国防订单与防务预算受益方；基建相关材料/工程/设备；提及本身代表政策注意力（最高相关性评分 5/5）
+- **风险**：估值已计入高增长预期，落地与变现节奏不确定；依赖政府预算与采购周期，政治不确定性高；依赖立法拨款与执行节奏；投资含义需进一步确认
+- **代表性原话**：
+  - 2026-02-27：「Anthropic better get their act together, and be helpful during this phase out period, or I will use the Full Power of the Presidency to make them comply, with …」 — [来源](https://truthsocial.com/@realDonaldTrump/116144552969293195)
+  - 2026-04-17：「Anthropic Who?」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-upon-arrival-phoenix-arizona-0)
+  - 2026-05-01：「Anthropic Well, only that they had a very good meeting.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-exchange-with-reporters-prior-departure-for-middleton-florida)
+
+### Meta Platforms, Inc.　（META，public）
+
+- **提及次数 / 时间**：7 次，2026-01-12 ～ 2026-12-16
+- **语境与情绪**：neutral、positive；主题 energy、infrastructure、other
+- **政策含义**：暂不明确
+- **可能投资线索**：能源生产、电网、核能与传统油气；基建相关材料/工程/设备；提及本身代表政策注意力（最高相关性评分 5/5）
+- **风险**：商品价格波动与政策反复风险；依赖立法拨款与执行节奏；投资含义需进一步确认
+- **代表性原话**：
+  - 2026-01-12：「Congratulations to DINA POWELL MCCORMICK, WHO HAS JUST BEEN NAMED THE NEW PRESIDENT OF META.」 — [来源](https://truthsocial.com/@realDonaldTrump/115882511750475574)
+  - 2026-07-15：「But Dina has been—she's been amazing—and she's gotten a very nice position as the president of Meta, working with a very good guy.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-pennsylvania-defense-and-innovation-summit-carlisle-pennsylvania)
+  - 2026-07-23：「In Louisiana—there's a guy looks like he's from Louisiana, to me—[ Laughter ]—public school teachers in Richard—so, think of that—Richland Parish are getting a…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-roundtable-discussion-the-ratepayer-protection-pledge)
+
 ### SpaceX　（未上市/未知，private）
 
 - **提及次数 / 时间**：7 次，2025-02-14 ～ 2026-10-19
@@ -328,18 +352,6 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2025-02-14：「Mr. Hannity. —— with PayPal and how you became involved in Tesla and SpaceX and Neuralink—and all these—— Senior Adviser Musk.」 — [来源](https://www.presidency.ucsb.edu/documents/interview-with-sean-hannity-the-fox-news-channels-sean-hannity-show)
   - 2026-07-06：「SpaceX Chief Executive Officer Elon R.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-trump-accounts-childrens-savings-program-and-exchange-with-reporters)
   - 2026-07-09：「Their Gift of 325 Million Dollars of SpaceX Stock is greatly appreciated by all.」 — [来源](https://truthsocial.com/@realDonaldTrump/116887463214588151)
-
-### Anthropic　（未上市/未知，private）
-
-- **提及次数 / 时间**：6 次，2026-02-27 ～ 2026-09-27
-- **语境与情绪**：mixed、neutral；主题 AI、defense、other
-- **政策含义**：暂不明确
-- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；国防订单与防务预算受益方；提及本身代表政策注意力（最高相关性评分 5/5）
-- **风险**：估值已计入高增长预期，落地与变现节奏不确定；依赖政府预算与采购周期，政治不确定性高；投资含义需进一步确认
-- **代表性原话**：
-  - 2026-02-27：「Anthropic better get their act together, and be helpful during this phase out period, or I will use the Full Power of the Presidency to make them comply, with …」 — [来源](https://truthsocial.com/@realDonaldTrump/116144552969293195)
-  - 2026-04-17：「Anthropic Who?」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-upon-arrival-phoenix-arizona-0)
-  - 2026-05-01：「Anthropic Well, only that they had a very good meeting.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-exchange-with-reporters-prior-departure-for-middleton-florida)
 
 ### Lockheed Martin Corporation　（LMT，public）
 
@@ -353,21 +365,9 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-03-19：「Lockheed is building five or six factories.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-prime-minister-takaichi-sanae-japan-and-exchange-with-reporters)
   - 2026-07-08：「And just today, at the summit, we announced $3 billion of new defense investments with U.S. companies, and Lockheed Martin will establish a world-class Patriot…」 — [来源](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-ankara-turkey)
 
-### Meta Platforms, Inc.　（META，public）
-
-- **提及次数 / 时间**：6 次，2026-01-12 ～ 2026-09-29
-- **语境与情绪**：neutral、positive；主题 energy、other
-- **政策含义**：暂不明确
-- **可能投资线索**：能源生产、电网、核能与传统油气；提及本身代表政策注意力（最高相关性评分 5/5）
-- **风险**：商品价格波动与政策反复风险；投资含义需进一步确认
-- **代表性原话**：
-  - 2026-01-12：「Congratulations to DINA POWELL MCCORMICK, WHO HAS JUST BEEN NAMED THE NEW PRESIDENT OF META.」 — [来源](https://truthsocial.com/@realDonaldTrump/115882511750475574)
-  - 2026-07-15：「But Dina has been—she's been amazing—and she's gotten a very nice position as the president of Meta, working with a very good guy.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-pennsylvania-defense-and-innovation-summit-carlisle-pennsylvania)
-  - 2026-07-23：「In Louisiana—there's a guy looks like he's from Louisiana, to me—[ Laughter ]—public school teachers in Richard—so, think of that—Richland Parish are getting a…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-roundtable-discussion-the-ratepayer-protection-pledge)
-
 ### Microsoft Corporation　（MSFT，public）
 
-- **提及次数 / 时间**：5 次，2026-01-12 ～ 2026-10-08
+- **提及次数 / 时间**：6 次，2026-01-12 ～ 2026-12-16
 - **语境与情绪**：neutral、positive；主题 AI、cloud、energy、other
 - **政策含义**：暂不明确
 - **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；云计算与企业 IT 支出；能源生产、电网、核能与传统油气；提及本身代表政策注意力（最高相关性评分 5/5）
@@ -388,6 +388,18 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2025-03-03：「Today, Taiwan Semiconductor is announcing that they will be investing at least $100 billion in new capital in the United States over the next short period of t…」 — [来源](https://www.whitehouse.gov/articles/2025/03/another-historic-investment-secured-under-president-trump/)
   - 2026-04-23：「TSMC, $165 billion.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-health-care-costs-and-affordability-and-exchange-with-reporters)
   - 2026-07-17：「Now, TSMC, the largest Leading Edge Semiconductor Chip Manufacturer in the World, has announced an additional 100 Billion Dollar Investment in their Semiconduc…」 — [来源](https://truthsocial.com/@realDonaldTrump/116936972968744613)
+
+### Amazon.com, Inc.　（AMZN，public）
+
+- **提及次数 / 时间**：4 次，2025-12-30 ～ 2026-12-16
+- **语境与情绪**：neutral、positive；主题 AI、infrastructure、other
+- **政策含义**：暂不明确
+- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；基建相关材料/工程/设备；提及本身代表政策注意力（最高相关性评分 5/5）
+- **风险**：估值已计入高增长预期，落地与变现节奏不确定；依赖立法拨款与执行节奏；投资含义需进一步确认
+- **代表性原话**：
+  - 2025-12-30：「Amazon to invest up to $50B to build AI infrastructure for US government agencies: https://www.foxbusiness.com/markets/amazon-invest-up-50b-build-ai-infrastruc…」 — [来源](https://truthsocial.com/@realDonaldTrump/115810597668691530)
+  - 2026-05-18：「At Amazon Pharmacy, it's been our mission to build a pharmacy with price transparency from day one, and it's been our mission to make sure that Americans who n…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-health-care-costs-and-affordability-and-exchange-with-reporters-0)
+  - 2026-07-24：「After having fined Apple, for no reason at all, 15 Billion Dollars, Meta, 3 Billion Dollars, Amazon 2.5 Billion Dollars, and many others, we have just been inf…」 — [来源](https://truthsocial.com/@realDonaldTrump/116976043318889040)
 
 ### International Business Machines (IBM)　（IBM，public）
 
@@ -413,18 +425,6 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-07-06：「And in some cases, they are adding them to the employee benefit packages, including Uber, Wells Fargo, Goldman Sachs, Visa, Robinhood, Mastercard, Intel, IBM, …」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-rose-garden-club-lunch)
   - 2026-10-08：「You can clap for him. [ Applause ] Jensen designed microprocessors and [at; White House correction] AMD and graphic chips at LSI Logic before cofounding NVIDIA…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-presenting-the-national-medal-science-and-national-medals-technology-and)
 
-### Amazon.com, Inc.　（AMZN，public）
-
-- **提及次数 / 时间**：3 次，2025-12-30 ～ 2026-07-24
-- **语境与情绪**：neutral、positive；主题 AI、infrastructure、other
-- **政策含义**：暂不明确
-- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；基建相关材料/工程/设备；提及本身代表政策注意力（最高相关性评分 5/5）
-- **风险**：估值已计入高增长预期，落地与变现节奏不确定；依赖立法拨款与执行节奏；投资含义需进一步确认
-- **代表性原话**：
-  - 2025-12-30：「Amazon to invest up to $50B to build AI infrastructure for US government agencies: https://www.foxbusiness.com/markets/amazon-invest-up-50b-build-ai-infrastruc…」 — [来源](https://truthsocial.com/@realDonaldTrump/115810597668691530)
-  - 2026-05-18：「At Amazon Pharmacy, it's been our mission to build a pharmacy with price transparency from day one, and it's been our mission to make sure that Americans who n…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-health-care-costs-and-affordability-and-exchange-with-reporters-0)
-  - 2026-07-24：「After having fined Apple, for no reason at all, 15 Billion Dollars, Meta, 3 Billion Dollars, Amazon 2.5 Billion Dollars, and many others, we have just been inf…」 — [来源](https://truthsocial.com/@realDonaldTrump/116976043318889040)
-
 ### Tesla, Inc.　（TSLA，public）
 
 - **提及次数 / 时间**：3 次，2025-02-14 ～ 2026-10-16
@@ -448,6 +448,17 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2024-12-02：「I am totally against the once great and powerful U.S. Steel being bought by a foreign company, in this case Nippon Steel of Japan.」 — [来源](https://www.cnn.com/2024/12/02/business/trump-block-us-nippon-steel-hnk-intl/index.html)
   - 2025-02-07：「On the economic field, there is the acquisition of U.S. Steel by Nippon Steel.」 — [来源](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shigeru-ishiba-japan)
 
+### OpenAI　（未上市/未知，private）
+
+- **提及次数 / 时间**：2 次，2026-09-29 ～ 2026-12-16
+- **语境与情绪**：neutral、positive；主题 AI、infrastructure
+- **政策含义**：暂不明确
+- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；基建相关材料/工程/设备（最高相关性评分 5/5）
+- **风险**：估值已计入高增长预期，落地与变现节奏不确定；依赖立法拨款与执行节奏
+- **代表性原话**：
+  - 2026-09-29：「We—so we build artificial intelligence because—— This is OpenAI.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-following-meeting-artificial-intelligence-and-exchange-with-reporters)
+  - 2026-12-16：「Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently deliver…」 — [来源](https://truthsocial.com/@realDonaldTrump/117798663181191821)
+
 ### The Coca-Cola Company　（KO，public）
 
 - **提及次数 / 时间**：2 次，2025-07-16 ～ 2026-05-01
@@ -468,16 +479,6 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 - **风险**：补贴依赖、用工成本与达产不及预期风险；资本开支兑现周期长、产能爬坡与地缘出口管制风险
 - **代表性原话**：
   - 2026-06-23：「Nokia is investing $30 million to expand its semiconductor testing and packaging operations.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-affordability-macungie-pennsylvania)
-
-### OpenAI　（未上市/未知，private）
-
-- **提及次数 / 时间**：1 次，2026-09-29 ～ 2026-09-29
-- **语境与情绪**：neutral；主题 AI
-- **政策含义**：暂不明确
-- **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事（最高相关性评分 5/5）
-- **风险**：估值已计入高增长预期，落地与变现节奏不确定
-- **代表性原话**：
-  - 2026-09-29：「We—so we build artificial intelligence because—— This is OpenAI.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-following-meeting-artificial-intelligence-and-exchange-with-reporters)
 
 ### Oracle Corporation　（ORCL，public）
 
