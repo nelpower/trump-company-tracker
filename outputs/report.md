@@ -1,6 +1,6 @@
 # Trump Company Mention Tracker — 研究报告
 
-*生成时间：2026-12-24 11:44　|　记录总数：**245***
+*生成时间：2026-12-25 11:40　|　记录总数：**251***
 
 > **重要声明 / Disclaimer**：本报告仅收集与整理特朗普公开言论中对具体公司的提及，用于投资研究的*注意力/政策线索*追踪。**特朗普的言论本身不构成任何买入或卖出建议**，言论与实际订单、合同、财报、估值之间往往存在巨大差距，且可能反复。任何投资决策必须结合公司财报、订单、现金流、估值与产业逻辑独立验证。数据由启发式规则自动抽取，可能存在误判，使用前请人工复核 `exact_quote` 与 `source_url`。
 
@@ -13,7 +13,7 @@
 | 2016 | 1 |
 | 2024 | 4 |
 | 2025 | 22 |
-| 2026 | 218 |
+| 2026 | 224 |
 
 **按月份：**
 
@@ -38,7 +38,7 @@
 | 2026-07 | 43 |
 | 2026-08 | 22 |
 | 2026-09 | 30 |
-| 2026-10 | 33 |
+| 2026-10 | 39 |
 | 2026-11 | 5 |
 | 2026-12 | 11 |
 
@@ -46,16 +46,16 @@
 
 | # | 公司 | ticker | mentions |
 | --- | --- | --- | --- |
-| 1 | The Boeing Company | BA | 31 |
-| 2 | Apple Inc. | AAPL | 27 |
+| 1 | The Boeing Company | BA | 32 |
+| 2 | Apple Inc. | AAPL | 28 |
 | 3 | NVIDIA Corporation | NVDA | 24 |
 | 4 | Intel Corporation | INTC | 24 |
-| 5 | Alphabet Inc. (Google) | GOOGL | 20 |
-| 6 | Dell Technologies Inc. | DELL | 18 |
-| 7 | General Motors Company | GM | 17 |
+| 5 | Alphabet Inc. (Google) | GOOGL | 22 |
+| 6 | General Motors Company | GM | 18 |
+| 7 | Dell Technologies Inc. | DELL | 18 |
 | 8 | Micron Technology, Inc. | MU | 13 |
-| 9 | United States Steel Corporation | X | 8 |
-| 10 | Meta Platforms, Inc. | META | 7 |
+| 9 | Meta Platforms, Inc. | META | 8 |
+| 10 | United States Steel Corporation | X | 8 |
 | 11 | Anthropic | — | 7 |
 | 12 | SpaceX | — | 7 |
 | 13 | Microsoft Corporation | MSFT | 6 |
@@ -71,9 +71,9 @@
 
 | 情绪 | 数量 | 占比 |
 | --- | --- | --- |
-| positive | 124 | 51% |
+| positive | 125 | 50% |
 | negative | 4 | 2% |
-| neutral | 113 | 46% |
+| neutral | 118 | 47% |
 | mixed | 4 | 2% |
 
 ## 4. 主题分布 (theme_tags)
@@ -81,17 +81,17 @@
 | 主题 | 出现次数 |
 | --- | --- |
 | AI | 11 |
-| data_center | 2 |
+| data_center | 3 |
 | defense | 14 |
 | energy | 9 |
-| manufacturing | 32 |
+| manufacturing | 33 |
 | semiconductor | 26 |
 | cloud | 2 |
 | auto | 6 |
 | aerospace | 17 |
 | infrastructure | 9 |
 | consumer | 5 |
-| other | 149 |
+| other | 153 |
 
 ## 5. 政策角度分布 (policy_angle)
 
@@ -104,9 +104,9 @@
 | national_security | 3 |
 | tariff | 6 |
 | tax_credit | 1 |
-| unknown | 212 |
+| unknown | 218 |
 
-## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-24)
+## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-25)
 
 _最近 30 天内没有新提及的公司（样本数据多为历史记录，属预期）。_
 
@@ -117,6 +117,8 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 | 2026-12-04 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 5 | positive | unknown | It is an Honor to be with Chairman and CEO of Taiwan Semiconductor Manufacturing Company,… | [link](https://truthsocial.com/@realDonaldTrump/117729446464084522) |
 | 2026-12-03 | NVIDIA Corporation | NVDA | 5 | positive | unknown | The investigation of NVIDIA and its leadership should be strong, tough, and concise, but … | [link](https://truthsocial.com/@realDonaldTrump/117723302346950955) |
 | 2026-11-23 | NVIDIA Corporation | NVDA | 5 | positive | government_contract | Separately, NVIDIA should continue its thorough internal investigation of the Company's c… | [link](https://truthsocial.com/@realDonaldTrump/117666141823845971) |
+| 2026-10-25 | General Motors Company | GM | 5 | neutral | unknown | Stellantis is building a new $400 million factory here in your State, Ford is pouring $3 … | [link](https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-michigan-republican-candidates-port-huron-michigan) |
+| 2026-10-24 | Meta Platforms, Inc. | META | 5 | neutral | unknown | And then the company—I think it was Meta—they agreed to pay everybody $10,000, and they w… | [link](https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-georgia-republican-candidates-perry-georgia) |
 | 2026-10-22 | Apple Inc. | AAPL | 5 | neutral | unknown | TRUMP Apple commits up to $100 million for US titanium in domestic manufacturing push: ht… | [link](https://truthsocial.com/@realDonaldTrump/117482204261904691) |
 | 2026-10-20 | The Boeing Company | BA | 5 | positive | tariff | Here in Kansas, the pharmaceutical company, Merck, is investing nearly 1 Billion Dollars … | [link](https://truthsocial.com/@realDonaldTrump/117470533012557706) |
 | 2026-10-20 | Intel Corporation | INTC | 5 | mixed | unknown | And you know, we have—so we went from being the chip company—we had the Intel; we have al… | [link](https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-for-north-carolina-republican-candidates-greenville-north-carolina) |
@@ -211,7 +213,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### The Boeing Company　（BA，public）
 
-- **提及次数 / 时间**：31 次，2016-12-06 ～ 2026-12-23
+- **提及次数 / 时间**：32 次，2016-12-06 ～ 2026-12-23
 - **语境与情绪**：negative、neutral、positive；主题 aerospace、defense、energy、infrastructure、manufacturing、other
 - **政策含义**：政府采购/合同、关税
 - **可能投资线索**：航空航天整机/分包/维修产业链；国防订单与防务预算受益方；能源生产、电网、核能与传统油气；基建相关材料/工程/设备；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力（最高相关性评分 5/5）
@@ -223,7 +225,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### Apple Inc.　（AAPL，public）
 
-- **提及次数 / 时间**：27 次，2024-10-25 ～ 2026-11-12
+- **提及次数 / 时间**：28 次，2024-10-25 ～ 2026-11-12
 - **语境与情绪**：negative、neutral、positive；主题 aerospace、consumer、defense、manufacturing、other、semiconductor
 - **政策含义**：政府采购/合同、制造业回流
 - **可能投资线索**：航空航天整机/分包/维修产业链；品牌认知与消费需求边际变化；国防订单与防务预算受益方；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力；半导体制造/设备/材料/代工产业链关注度上升（最高相关性评分 5/5）
@@ -259,7 +261,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### Alphabet Inc. (Google)　（GOOGL，public）
 
-- **提及次数 / 时间**：20 次，2024-10-25 ～ 2026-12-16
+- **提及次数 / 时间**：22 次，2024-10-25 ～ 2026-12-16
 - **语境与情绪**：neutral、positive；主题 AI、data_center、defense、infrastructure、manufacturing、other
 - **政策含义**：制造业回流
 - **可能投资线索**：AI 算力、模型、应用及配套基础设施需求叙事；数据中心、电力、冷却、网络与服务器供应链；国防订单与防务预算受益方；基建相关材料/工程/设备；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力（最高相关性评分 5/5）
@@ -283,7 +285,7 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
 
 ### General Motors Company　（GM，public）
 
-- **提及次数 / 时间**：17 次，2025-05-04 ～ 2026-10-10
+- **提及次数 / 时间**：18 次，2025-05-04 ～ 2026-10-25
 - **语境与情绪**：neutral、positive；主题 auto、manufacturing、other
 - **政策含义**：制造业回流、关税
 - **可能投资线索**：整车/零部件/电动化转型；美国本土制造、回流与配套设备/建设；提及本身代表政策注意力（最高相关性评分 5/5）
@@ -304,6 +306,18 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-04-23：「We had Micron, $200 billion.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-health-care-costs-and-affordability-and-exchange-with-reporters)
   - 2026-05-13：「It is an Honor to have Jensen, Elon, Tim Apple, Larry Fink, Stephen Schwarzmann, Kelly Ortberg (Boeing), Brian Sikes (Cargill), Jane Fraser (Citi), Larry Culp …」 — [来源](https://truthsocial.com/@realDonaldTrump/116565066757116256)
   - 2026-05-22：「And Micron—boy, Micron is great.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-national-economy-suffern-new-york)
+
+### Meta Platforms, Inc.　（META，public）
+
+- **提及次数 / 时间**：8 次，2026-01-12 ～ 2026-12-16
+- **语境与情绪**：neutral、positive；主题 data_center、energy、infrastructure、other
+- **政策含义**：暂不明确
+- **可能投资线索**：数据中心、电力、冷却、网络与服务器供应链；能源生产、电网、核能与传统油气；基建相关材料/工程/设备；提及本身代表政策注意力（最高相关性评分 5/5）
+- **风险**：电力/土地瓶颈与超额建设(overbuild)风险；商品价格波动与政策反复风险；依赖立法拨款与执行节奏；投资含义需进一步确认
+- **代表性原话**：
+  - 2026-01-12：「Congratulations to DINA POWELL MCCORMICK, WHO HAS JUST BEEN NAMED THE NEW PRESIDENT OF META.」 — [来源](https://truthsocial.com/@realDonaldTrump/115882511750475574)
+  - 2026-07-15：「But Dina has been—she's been amazing—and she's gotten a very nice position as the president of Meta, working with a very good guy.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-pennsylvania-defense-and-innovation-summit-carlisle-pennsylvania)
+  - 2026-07-23：「In Louisiana—there's a guy looks like he's from Louisiana, to me—[ Laughter ]—public school teachers in Richard—so, think of that—Richland Parish are getting a…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-roundtable-discussion-the-ratepayer-protection-pledge)
 
 ### United States Steel Corporation　（X，public）
 
@@ -328,18 +342,6 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-02-27：「Anthropic better get their act together, and be helpful during this phase out period, or I will use the Full Power of the Presidency to make them comply, with …」 — [来源](https://truthsocial.com/@realDonaldTrump/116144552969293195)
   - 2026-04-17：「Anthropic Who?」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-upon-arrival-phoenix-arizona-0)
   - 2026-05-01：「Anthropic Well, only that they had a very good meeting.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-exchange-with-reporters-prior-departure-for-middleton-florida)
-
-### Meta Platforms, Inc.　（META，public）
-
-- **提及次数 / 时间**：7 次，2026-01-12 ～ 2026-12-16
-- **语境与情绪**：neutral、positive；主题 energy、infrastructure、other
-- **政策含义**：暂不明确
-- **可能投资线索**：能源生产、电网、核能与传统油气；基建相关材料/工程/设备；提及本身代表政策注意力（最高相关性评分 5/5）
-- **风险**：商品价格波动与政策反复风险；依赖立法拨款与执行节奏；投资含义需进一步确认
-- **代表性原话**：
-  - 2026-01-12：「Congratulations to DINA POWELL MCCORMICK, WHO HAS JUST BEEN NAMED THE NEW PRESIDENT OF META.」 — [来源](https://truthsocial.com/@realDonaldTrump/115882511750475574)
-  - 2026-07-15：「But Dina has been—she's been amazing—and she's gotten a very nice position as the president of Meta, working with a very good guy.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-pennsylvania-defense-and-innovation-summit-carlisle-pennsylvania)
-  - 2026-07-23：「In Louisiana—there's a guy looks like he's from Louisiana, to me—[ Laughter ]—public school teachers in Richard—so, think of that—Richland Parish are getting a…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-roundtable-discussion-the-ratepayer-protection-pledge)
 
 ### SpaceX　（未上市/未知，private）
 
