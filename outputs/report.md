@@ -1,6 +1,6 @@
 # Trump Company Mention Tracker — 研究报告
 
-*生成时间：2026-12-25 11:40　|　记录总数：**251***
+*生成时间：2026-12-26 11:08　|　记录总数：**252***
 
 > **重要声明 / Disclaimer**：本报告仅收集与整理特朗普公开言论中对具体公司的提及，用于投资研究的*注意力/政策线索*追踪。**特朗普的言论本身不构成任何买入或卖出建议**，言论与实际订单、合同、财报、估值之间往往存在巨大差距，且可能反复。任何投资决策必须结合公司财报、订单、现金流、估值与产业逻辑独立验证。数据由启发式规则自动抽取，可能存在误判，使用前请人工复核 `exact_quote` 与 `source_url`。
 
@@ -13,7 +13,7 @@
 | 2016 | 1 |
 | 2024 | 4 |
 | 2025 | 22 |
-| 2026 | 224 |
+| 2026 | 225 |
 
 **按月份：**
 
@@ -38,7 +38,7 @@
 | 2026-07 | 43 |
 | 2026-08 | 22 |
 | 2026-09 | 30 |
-| 2026-10 | 39 |
+| 2026-10 | 40 |
 | 2026-11 | 5 |
 | 2026-12 | 11 |
 
@@ -55,9 +55,9 @@
 | 7 | Dell Technologies Inc. | DELL | 18 |
 | 8 | Micron Technology, Inc. | MU | 13 |
 | 9 | Meta Platforms, Inc. | META | 8 |
-| 10 | United States Steel Corporation | X | 8 |
-| 11 | Anthropic | — | 7 |
-| 12 | SpaceX | — | 7 |
+| 10 | SpaceX | — | 8 |
+| 11 | United States Steel Corporation | X | 8 |
+| 12 | Anthropic | — | 7 |
 | 13 | Microsoft Corporation | MSFT | 6 |
 | 14 | Lockheed Martin Corporation | LMT | 6 |
 | 15 | Taiwan Semiconductor Manufacturing Company (TSMC) | TSM | 5 |
@@ -73,7 +73,7 @@
 | --- | --- | --- |
 | positive | 125 | 50% |
 | negative | 4 | 2% |
-| neutral | 118 | 47% |
+| neutral | 119 | 47% |
 | mixed | 4 | 2% |
 
 ## 4. 主题分布 (theme_tags)
@@ -91,7 +91,7 @@
 | aerospace | 17 |
 | infrastructure | 9 |
 | consumer | 5 |
-| other | 153 |
+| other | 154 |
 
 ## 5. 政策角度分布 (policy_angle)
 
@@ -104,9 +104,9 @@
 | national_security | 3 |
 | tariff | 6 |
 | tax_credit | 1 |
-| unknown | 218 |
+| unknown | 219 |
 
-## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-25)
+## 6. 最近 30 天新增公司 mentions (相对运行日 2026-12-26)
 
 _最近 30 天内没有新提及的公司（样本数据多为历史记录，属预期）。_
 
@@ -319,6 +319,18 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-07-15：「But Dina has been—she's been amazing—and she's gotten a very nice position as the president of Meta, working with a very good guy.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-pennsylvania-defense-and-innovation-summit-carlisle-pennsylvania)
   - 2026-07-23：「In Louisiana—there's a guy looks like he's from Louisiana, to me—[ Laughter ]—public school teachers in Richard—so, think of that—Richland Parish are getting a…」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-roundtable-discussion-the-ratepayer-protection-pledge)
 
+### SpaceX　（未上市/未知，private）
+
+- **提及次数 / 时间**：8 次，2025-02-14 ～ 2026-10-22
+- **语境与情绪**：neutral、positive；主题 other
+- **政策含义**：暂不明确
+- **可能投资线索**：提及本身代表政策注意力（最高相关性评分 3/5）
+- **风险**：投资含义需进一步确认
+- **代表性原话**：
+  - 2025-02-14：「Mr. Hannity. —— with PayPal and how you became involved in Tesla and SpaceX and Neuralink—and all these—— Senior Adviser Musk.」 — [来源](https://www.presidency.ucsb.edu/documents/interview-with-sean-hannity-the-fox-news-channels-sean-hannity-show)
+  - 2026-07-06：「SpaceX Chief Executive Officer Elon R.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-trump-accounts-childrens-savings-program-and-exchange-with-reporters)
+  - 2026-07-09：「Their Gift of 325 Million Dollars of SpaceX Stock is greatly appreciated by all.」 — [来源](https://truthsocial.com/@realDonaldTrump/116887463214588151)
+
 ### United States Steel Corporation　（X，public）
 
 - **提及次数 / 时间**：8 次，2024-12-02 ～ 2026-10-02
@@ -342,18 +354,6 @@ _最近 30 天内没有新提及的公司（样本数据多为历史记录，属
   - 2026-02-27：「Anthropic better get their act together, and be helpful during this phase out period, or I will use the Full Power of the Presidency to make them comply, with …」 — [来源](https://truthsocial.com/@realDonaldTrump/116144552969293195)
   - 2026-04-17：「Anthropic Who?」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-upon-arrival-phoenix-arizona-0)
   - 2026-05-01：「Anthropic Well, only that they had a very good meeting.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-exchange-with-reporters-prior-departure-for-middleton-florida)
-
-### SpaceX　（未上市/未知，private）
-
-- **提及次数 / 时间**：7 次，2025-02-14 ～ 2026-10-19
-- **语境与情绪**：neutral、positive；主题 other
-- **政策含义**：暂不明确
-- **可能投资线索**：提及本身代表政策注意力（最高相关性评分 3/5）
-- **风险**：投资含义需进一步确认
-- **代表性原话**：
-  - 2025-02-14：「Mr. Hannity. —— with PayPal and how you became involved in Tesla and SpaceX and Neuralink—and all these—— Senior Adviser Musk.」 — [来源](https://www.presidency.ucsb.edu/documents/interview-with-sean-hannity-the-fox-news-channels-sean-hannity-show)
-  - 2026-07-06：「SpaceX Chief Executive Officer Elon R.」 — [来源](https://www.presidency.ucsb.edu/documents/remarks-the-trump-accounts-childrens-savings-program-and-exchange-with-reporters)
-  - 2026-07-09：「Their Gift of 325 Million Dollars of SpaceX Stock is greatly appreciated by all.」 — [来源](https://truthsocial.com/@realDonaldTrump/116887463214588151)
 
 ### Lockheed Martin Corporation　（LMT，public）
 
